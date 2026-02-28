@@ -1,4 +1,4 @@
-# 🍳 Flavour Fusion - AI Recipe Blogging
+# 🍳 Flavour Fusion - AI - Driven Recipe Blogging
 
 Generate unique, customized recipes using **Google's Gemini AI**.
 
